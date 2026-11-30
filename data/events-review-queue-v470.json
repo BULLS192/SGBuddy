@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-11-29",
+  "asOf": "2026-11-30",
   "candidates": [
     {
       "id": "313-celebrateyourbdaywithus",
@@ -21,23 +21,6 @@
       "reason": "Check that this offer includes a public activity, not solely retail discounts"
     },
     {
-      "id": "gardens-race-sustainability-2026",
-      "title": "Race to Sustainability! 2026",
-      "titleSource": "official-detail-page",
-      "titleReviewRequired": false,
-      "startDate": "2026-10-22",
-      "endDate": "2026-11-29",
-      "venue": "Gardens by the Bay",
-      "sourceId": "gardens",
-      "sourceUrl": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/race-to-sustainability-2026.html",
-      "admission": "check",
-      "admissionEvidence": "official-detail-page-needs-editor",
-      "access": "unverified",
-      "status": "needs-review",
-      "kind": "event",
-      "reason": "Source reviewed 2026-10-15; editor must verify public eligibility, live details and listing permissions."
-    },
-    {
       "id": "313-merry-moments-with-mochiak-and-ahwoo",
       "title": "Merry Moments with Mochiak & AhWoo",
       "titleSource": "h1",
@@ -56,72 +39,6 @@
       "reason": "Check that this offer includes a public activity, not solely retail discounts"
     },
     {
-      "id": "expo-aia-hyrox-singapore",
-      "title": "Events @ Singapore EXPO | AIA HYROX Singapore",
-      "titleSource": "og:title",
-      "titleReviewRequired": false,
-      "startDate": "2026-11-26",
-      "endDate": "2026-11-29",
-      "venue": "Halls 3 – 6A",
-      "sourceId": "expo",
-      "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/aia-hyrox-singapore/",
-      "admission": "ticketed",
-      "admissionEvidence": "official-venue-ticketed",
-      "access": "public-stated",
-      "publicAccessEvidence": "official-venue-admission-label",
-      "status": "needs-review",
-      "kind": "event",
-      "reason": "Verify original official admission details, current dates and public eligibility"
-    },
-    {
-      "id": "suntec-json-anime-festival-asia-afa-26-japan-pop-culture-now-2026-11-27",
-      "title": "Anime Festival Asia (AFA 26) \"Japan Pop Culture Now!\"",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-29",
-      "venue": "Suntec Singapore Convention & Exhibition Centre",
-      "sourceId": "suntec-convention",
-      "sourceUrl": "https://www.suntecsingapore.com/visit-events/anime-festival-asia-afa-26-japan-pop-culture-now",
-      "status": "needs-review",
-      "access": "unverified",
-      "reason": "Review official admission, dates and public accessibility before publishing"
-    },
-    {
-      "id": "expo-megatex",
-      "title": "Events @ Singapore EXPO | MEGATEX",
-      "titleSource": "og:title",
-      "titleReviewRequired": false,
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-29",
-      "venue": "Hall 6B",
-      "sourceId": "expo",
-      "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/megatex/",
-      "admission": "free",
-      "admissionEvidence": "official-venue-free",
-      "access": "public-stated",
-      "publicAccessEvidence": "official-venue-admission-label",
-      "status": "needs-review",
-      "kind": "event",
-      "reason": "Verify original official admission details, current dates and public eligibility"
-    },
-    {
-      "id": "expo-fkj-tyber-tour-in-singapore",
-      "title": "Events @ Singapore EXPO | FKJ - Tyber Tour in Singapore",
-      "titleSource": "og:title",
-      "titleReviewRequired": false,
-      "startDate": "2026-11-29",
-      "endDate": "2026-11-29",
-      "venue": "Arena @ EXPO",
-      "sourceId": "expo",
-      "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/fkj-tyber-tour-in-singapore/",
-      "admission": "ticketed",
-      "admissionEvidence": "official-venue-ticketed",
-      "access": "public-stated",
-      "publicAccessEvidence": "official-venue-admission-label",
-      "status": "needs-review",
-      "kind": "event",
-      "reason": "Verify original official admission details, current dates and public eligibility"
-    },
-    {
       "id": "suntec-json-livesmart-asia-yess21-workshop-2026-11-30",
       "title": "Livesmart Asia YESS21 Workshop",
       "startDate": "2026-11-30",
@@ -132,6 +49,24 @@
       "status": "needs-review",
       "access": "unverified",
       "reason": "Review official admission, dates and public accessibility before publishing"
+    },
+    {
+      "id": "expo-kpopx-fitness-piloxing-december",
+      "title": "Events @ Singapore EXPO | KpopX Fitness & Piloxing (December)",
+      "titleSource": "og:title",
+      "titleReviewRequired": false,
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "venue": "Foyer 2, Atrium 6",
+      "sourceId": "expo",
+      "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/kpopx-fitness-piloxing-december/",
+      "admission": "free",
+      "admissionEvidence": "official-venue-free",
+      "access": "public-stated",
+      "publicAccessEvidence": "official-venue-admission-label",
+      "status": "needs-review",
+      "kind": "event",
+      "reason": "Verify original official admission details, current dates and public eligibility"
     },
     {
       "id": "suntec-json-sales-and-marketing-workshop-2026-12-01",
@@ -171,6 +106,24 @@
       "admissionEvidence": "official-venue-ticketed",
       "access": "public-stated",
       "publicAccessEvidence": "official-venue-admission-label",
+      "status": "needs-review",
+      "kind": "event",
+      "reason": "Verify original official admission details, current dates and public eligibility"
+    },
+    {
+      "id": "expo-winter-time-expo-sales",
+      "title": "Events @ Singapore EXPO | Winter Time Expo Sales",
+      "titleSource": "og:title",
+      "titleReviewRequired": false,
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-06",
+      "venue": "Hall 3B",
+      "sourceId": "expo",
+      "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/winter-time-expo-sales/",
+      "admission": "check",
+      "admissionEvidence": null,
+      "access": "unverified",
+      "publicAccessEvidence": null,
       "status": "needs-review",
       "kind": "event",
       "reason": "Verify original official admission details, current dates and public eligibility"
@@ -645,7 +598,7 @@
       "reviewOnly": true,
       "links": 10,
       "state": "reachable",
-      "reviewCandidates": 10
+      "reviewCandidates": 9
     },
     {
       "source": "suntec-city-html",
