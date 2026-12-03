@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "candidates": [
     {
       "id": "313-celebrateyourbdaywithus",
@@ -57,24 +57,6 @@
       "reason": "Verify original official admission details, current dates and public eligibility"
     },
     {
-      "id": "expo-intralogistex-singapore",
-      "title": "Events @ Singapore EXPO | IntraLogisteX Singapore",
-      "titleSource": "og:title",
-      "titleReviewRequired": false,
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-03",
-      "venue": "Hall 3A",
-      "sourceId": "expo",
-      "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/intralogistex-singapore/",
-      "admission": "ticketed",
-      "admissionEvidence": "official-venue-ticketed",
-      "access": "public-stated",
-      "publicAccessEvidence": "official-venue-admission-label",
-      "status": "needs-review",
-      "kind": "event",
-      "reason": "Verify original official admission details, current dates and public eligibility"
-    },
-    {
       "id": "expo-winter-time-expo-sales",
       "title": "Events @ Singapore EXPO | Winter Time Expo Sales",
       "titleSource": "og:title",
@@ -91,18 +73,6 @@
       "status": "needs-review",
       "kind": "event",
       "reason": "Verify original official admission details, current dates and public eligibility"
-    },
-    {
-      "id": "suntec-json-livesmart-asia-yess21-workshop-2026-12-03",
-      "title": "Livesmart Asia YESS21 Workshop",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "venue": "Suntec Singapore Convention & Exhibition Centre",
-      "sourceId": "suntec-convention",
-      "sourceUrl": "https://www.suntecsingapore.com/visit-events/livesmart-asia-yess21-workshop-3-53nn2-lm8m7",
-      "status": "needs-review",
-      "access": "unverified",
-      "reason": "Review official admission, dates and public accessibility before publishing"
     },
     {
       "id": "suntec-json-esmo-asia-2026-2026-12-04",
@@ -559,13 +529,13 @@
     {
       "feed": "suntec-json",
       "state": "reachable",
-      "candidateCount": 28,
+      "candidateCount": 27,
       "format": "squarespace-json"
     },
     {
       "feed": "nea-events-rss",
       "state": "unavailable",
-      "message": "Not an RSS/Atom feed"
+      "message": "HTTP 404"
     }
   ]
 }
