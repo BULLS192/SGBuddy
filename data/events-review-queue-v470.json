@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-07",
   "candidates": [
     {
       "id": "313-celebrateyourbdaywithus",
@@ -57,54 +57,6 @@
       "reason": "Verify original official admission details, current dates and public eligibility"
     },
     {
-      "id": "expo-winter-time-expo-sales",
-      "title": "Events @ Singapore EXPO | Winter Time Expo Sales",
-      "titleSource": "og:title",
-      "titleReviewRequired": false,
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-06",
-      "venue": "Hall 3B",
-      "sourceId": "expo",
-      "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/winter-time-expo-sales/",
-      "admission": "check",
-      "admissionEvidence": null,
-      "access": "unverified",
-      "publicAccessEvidence": null,
-      "status": "needs-review",
-      "kind": "event",
-      "reason": "Verify original official admission details, current dates and public eligibility"
-    },
-    {
-      "id": "suntec-json-esmo-asia-2026-2026-12-04",
-      "title": "ESMO Asia 2026",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-06",
-      "venue": "Suntec Singapore Convention & Exhibition Centre",
-      "sourceId": "suntec-convention",
-      "sourceUrl": "https://www.suntecsingapore.com/visit-events/9c5g69g9effhopn21x13sd39bguj8g",
-      "status": "needs-review",
-      "access": "unverified",
-      "reason": "Review official admission, dates and public accessibility before publishing"
-    },
-    {
-      "id": "expo-asia-tcm-wellness-expo-2026",
-      "title": "Events @ Singapore EXPO | ASIA TCM & WELLNESS EXPO 2026",
-      "titleSource": "og:title",
-      "titleReviewRequired": false,
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-06",
-      "venue": "Hall 5B",
-      "sourceId": "expo",
-      "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/asia-tcm-wellness-expo-2026/",
-      "admission": "free",
-      "admissionEvidence": "official-venue-free",
-      "access": "public-stated",
-      "publicAccessEvidence": "official-venue-admission-label",
-      "status": "needs-review",
-      "kind": "event",
-      "reason": "Verify original official admission details, current dates and public eligibility"
-    },
-    {
       "id": "expo-home-planner-furniture-reno-expo",
       "title": "Events @ Singapore EXPO | Home Planner Furniture & Reno Expo",
       "titleSource": "og:title",
@@ -114,24 +66,6 @@
       "venue": "Hall 6A",
       "sourceId": "expo",
       "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/home-planner-furniture-reno-expo/",
-      "admission": "free",
-      "admissionEvidence": "official-venue-free",
-      "access": "public-stated",
-      "publicAccessEvidence": "official-venue-admission-label",
-      "status": "needs-review",
-      "kind": "event",
-      "reason": "Verify original official admission details, current dates and public eligibility"
-    },
-    {
-      "id": "expo-sgcarmart-carnival-dec-2026",
-      "title": "Events @ Singapore EXPO | Sgcarmart CARnival Dec 2026",
-      "titleSource": "og:title",
-      "titleReviewRequired": false,
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-06",
-      "venue": "Hall 4",
-      "sourceId": "expo",
-      "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/sgcarmart-carnival-dec-2026/",
       "admission": "free",
       "admissionEvidence": "official-venue-free",
       "access": "public-stated",
@@ -523,19 +457,50 @@
       "status": "needs-review",
       "access": "unverified",
       "reason": "Review official admission, dates and public accessibility before publishing"
+    },
+    {
+      "id": "expo-race-the-globe-singapore",
+      "title": "Events @ Singapore EXPO | Race The Globe, Singapore",
+      "titleSource": "og:title",
+      "titleReviewRequired": false,
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "venue": "Hall 3",
+      "sourceId": "expo",
+      "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/race-the-globe-singapore/",
+      "admission": "check",
+      "admissionEvidence": null,
+      "access": "unverified",
+      "publicAccessEvidence": null,
+      "status": "needs-review",
+      "kind": "event",
+      "reason": "Verify original official admission details, current dates and public eligibility"
     }
   ],
   "diagnostics": [
     {
-      "feed": "suntec-json",
+      "source": "expo-html",
+      "kind": "event",
+      "reviewOnly": true,
+      "links": 7,
       "state": "reachable",
-      "candidateCount": 27,
-      "format": "squarespace-json"
+      "reviewCandidates": 7
     },
     {
-      "feed": "nea-events-rss",
-      "state": "unavailable",
-      "message": "HTTP 404"
+      "source": "suntec-city-html",
+      "kind": "event",
+      "reviewOnly": true,
+      "links": 0,
+      "state": "reachable",
+      "reviewCandidates": 0
+    },
+    {
+      "source": "313-html",
+      "kind": "promotion",
+      "reviewOnly": true,
+      "links": 2,
+      "state": "reachable",
+      "reviewCandidates": 2
     }
   ]
 }
