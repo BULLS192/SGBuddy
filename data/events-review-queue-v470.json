@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-10",
   "candidates": [
     {
       "id": "313-celebrateyourbdaywithus",
@@ -357,6 +357,24 @@
       "reason": "Review official admission, dates and public accessibility before publishing"
     },
     {
+      "id": "expo-mummys-market-biggest-baby-fair-in-southeast-asia",
+      "title": "Events @ Singapore EXPO | Mummys Market Biggest Baby Fair in Southeast Asia",
+      "titleSource": "og:title",
+      "titleReviewRequired": false,
+      "startDate": "2027-01-15",
+      "endDate": "2027-01-17",
+      "venue": "Hall 5",
+      "sourceId": "expo",
+      "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/mummys-market-biggest-baby-fair-in-southeast-asia/",
+      "admission": "check",
+      "admissionEvidence": null,
+      "access": "unverified",
+      "publicAccessEvidence": null,
+      "status": "needs-review",
+      "kind": "event",
+      "reason": "Verify original official admission details, current dates and public eligibility"
+    },
+    {
       "id": "suntec-json-homefest-2027-2027-01-15",
       "title": "HomeFest 2027",
       "startDate": "2027-01-15",
@@ -376,18 +394,6 @@
       "venue": "Suntec Singapore Convention & Exhibition Centre",
       "sourceId": "suntec-convention",
       "sourceUrl": "https://www.suntecsingapore.com/visit-events/me-you-market-3",
-      "status": "needs-review",
-      "access": "unverified",
-      "reason": "Review official admission, dates and public accessibility before publishing"
-    },
-    {
-      "id": "suntec-json-university-of-edinburgh-conference-2027-01-15",
-      "title": "University of Edinburgh Conference",
-      "startDate": "2027-01-15",
-      "endDate": "2027-01-16",
-      "venue": "Suntec Singapore Convention & Exhibition Centre",
-      "sourceId": "suntec-convention",
-      "sourceUrl": "https://www.suntecsingapore.com/visit-events/university-of-edinburgh-conference",
       "status": "needs-review",
       "access": "unverified",
       "reason": "Review official admission, dates and public accessibility before publishing"
@@ -493,6 +499,18 @@
       "status": "needs-review",
       "kind": "event",
       "reason": "Verify original official admission details, current dates and public eligibility"
+    },
+    {
+      "id": "suntec-json-moe-education-conversations-2027-01-30",
+      "title": "MOE Education Conversations",
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "venue": "Suntec Singapore Convention & Exhibition Centre",
+      "sourceId": "suntec-convention",
+      "sourceUrl": "https://www.suntecsingapore.com/visit-events/moe-education-conversations-1",
+      "status": "needs-review",
+      "access": "unverified",
+      "reason": "Review official admission, dates and public accessibility before publishing"
     }
   ],
   "diagnostics": [
@@ -500,9 +518,9 @@
       "source": "expo-html",
       "kind": "event",
       "reviewOnly": true,
-      "links": 8,
+      "links": 9,
       "state": "reachable",
-      "reviewCandidates": 8
+      "reviewCandidates": 9
     },
     {
       "source": "suntec-city-html",
