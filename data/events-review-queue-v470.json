@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "candidates": [
     {
       "id": "313-celebrateyourbdaywithus",
@@ -75,18 +75,6 @@
       "reason": "Verify original official admission details, current dates and public eligibility"
     },
     {
-      "id": "suntec-json-13th-singapore-international-chemistry-conference-sicc-2026-2026-12-07",
-      "title": "13th Singapore International Chemistry Conference (SICC) 2026",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-11",
-      "venue": "Suntec Singapore Convention & Exhibition Centre",
-      "sourceId": "suntec-convention",
-      "sourceUrl": "https://www.suntecsingapore.com/visit-events/13th-singapore-international-chemistry-conference-sicc-2026",
-      "status": "needs-review",
-      "access": "unverified",
-      "reason": "Review official admission, dates and public accessibility before publishing"
-    },
-    {
       "id": "expo-beauty-fiesta-christmas-2026",
       "title": "Events @ Singapore EXPO | Beauty Fiesta Christmas 2026",
       "titleSource": "og:title",
@@ -100,6 +88,24 @@
       "admissionEvidence": "official-venue-ticketed",
       "access": "public-stated",
       "publicAccessEvidence": "official-venue-admission-label",
+      "status": "needs-review",
+      "kind": "event",
+      "reason": "Verify original official admission details, current dates and public eligibility"
+    },
+    {
+      "id": "expo-home-appliance-fair",
+      "title": "Events @ Singapore EXPO | Home Appliance Fair",
+      "titleSource": "og:title",
+      "titleReviewRequired": false,
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-13",
+      "venue": "Hall 5A",
+      "sourceId": "expo",
+      "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/home-appliance-fair/",
+      "admission": "check",
+      "admissionEvidence": null,
+      "access": "unverified",
+      "publicAccessEvidence": null,
       "status": "needs-review",
       "kind": "event",
       "reason": "Verify original official admission details, current dates and public eligibility"
