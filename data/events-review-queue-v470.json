@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "candidates": [
     {
       "id": "313-celebrateyourbdaywithus",
@@ -118,30 +118,6 @@
       "venue": "Suntec Singapore Convention & Exhibition Centre",
       "sourceId": "suntec-convention",
       "sourceUrl": "https://www.suntecsingapore.com/visit-events/good-pet-fair-2026",
-      "status": "needs-review",
-      "access": "unverified",
-      "reason": "Review official admission, dates and public accessibility before publishing"
-    },
-    {
-      "id": "suntec-json-staff-party-dec-2026-2026-12-11",
-      "title": "Staff Party (Dec 2026)",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "venue": "Suntec Singapore Convention & Exhibition Centre",
-      "sourceId": "suntec-convention",
-      "sourceUrl": "https://www.suntecsingapore.com/visit-events/staff-party-dec-2026",
-      "status": "needs-review",
-      "access": "unverified",
-      "reason": "Review official admission, dates and public accessibility before publishing"
-    },
-    {
-      "id": "suntec-json-cws-annual-thanksgiving-2026-12-12",
-      "title": "CWS Annual Thanksgiving",
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-12",
-      "venue": "Suntec Singapore Convention & Exhibition Centre",
-      "sourceId": "suntec-convention",
-      "sourceUrl": "https://www.suntecsingapore.com/visit-events/cws-annual-thanksgiving",
       "status": "needs-review",
       "access": "unverified",
       "reason": "Review official admission, dates and public accessibility before publishing"
@@ -521,28 +497,15 @@
   ],
   "diagnostics": [
     {
-      "source": "expo-html",
-      "kind": "event",
-      "reviewOnly": true,
-      "links": 9,
+      "feed": "suntec-json",
       "state": "reachable",
-      "reviewCandidates": 9
+      "candidateCount": 23,
+      "format": "squarespace-json"
     },
     {
-      "source": "suntec-city-html",
-      "kind": "event",
-      "reviewOnly": true,
-      "links": 0,
-      "state": "reachable",
-      "reviewCandidates": 0
-    },
-    {
-      "source": "313-html",
-      "kind": "promotion",
-      "reviewOnly": true,
-      "links": 2,
-      "state": "reachable",
-      "reviewCandidates": 2
+      "feed": "nea-events-rss",
+      "state": "unavailable",
+      "message": "Not an RSS/Atom feed"
     }
   ]
 }
