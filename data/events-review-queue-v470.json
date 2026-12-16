@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-16",
   "candidates": [
     {
       "id": "313-celebrateyourbdaywithus",
@@ -315,6 +315,42 @@
       "reason": "Review official admission, dates and public accessibility before publishing"
     },
     {
+      "id": "expo-2026-27-taemin-world-tour-liminal-in-singapore",
+      "title": "Events @ Singapore EXPO | 2026–27 TAEMIN WORLD TOUR LiMiNaL in SINGAPORE",
+      "titleSource": "og:title",
+      "titleReviewRequired": false,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "venue": "Arena @ EXPO",
+      "sourceId": "expo",
+      "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/2026-27-taemin-world-tour-liminal-in-singapore/",
+      "admission": "ticketed",
+      "admissionEvidence": "official-venue-ticketed",
+      "access": "public-stated",
+      "publicAccessEvidence": "official-venue-admission-label",
+      "status": "needs-review",
+      "kind": "event",
+      "reason": "Verify original official admission details, current dates and public eligibility"
+    },
+    {
+      "id": "expo-redline-fitness-games",
+      "title": "Events @ Singapore EXPO | REDLINE Fitness Games",
+      "titleSource": "og:title",
+      "titleReviewRequired": false,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "venue": "Hall 3",
+      "sourceId": "expo",
+      "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/redline-fitness-games/",
+      "admission": "ticketed",
+      "admissionEvidence": "official-venue-ticketed",
+      "access": "public-stated",
+      "publicAccessEvidence": "official-venue-admission-label",
+      "status": "needs-review",
+      "kind": "event",
+      "reason": "Verify original official admission details, current dates and public eligibility"
+    },
+    {
       "id": "suntec-json-hitcheed-wedding-wonderland-2027-2027-01-23",
       "title": "Hitcheed Wedding Wonderland 2027",
       "startDate": "2027-01-23",
@@ -383,15 +419,28 @@
   ],
   "diagnostics": [
     {
-      "feed": "suntec-json",
+      "source": "expo-html",
+      "kind": "event",
+      "reviewOnly": true,
+      "links": 8,
       "state": "reachable",
-      "candidateCount": 21,
-      "format": "squarespace-json"
+      "reviewCandidates": 7
     },
     {
-      "feed": "nea-events-rss",
-      "state": "unavailable",
-      "message": "Not an RSS/Atom feed"
+      "source": "suntec-city-html",
+      "kind": "event",
+      "reviewOnly": true,
+      "links": 0,
+      "state": "reachable",
+      "reviewCandidates": 0
+    },
+    {
+      "source": "313-html",
+      "kind": "promotion",
+      "reviewOnly": true,
+      "links": 2,
+      "state": "reachable",
+      "reviewCandidates": 2
     }
   ]
 }
