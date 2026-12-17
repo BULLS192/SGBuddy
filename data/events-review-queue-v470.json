@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-18",
   "candidates": [
     {
       "id": "313-celebrateyourbdaywithus",
@@ -316,7 +316,7 @@
     },
     {
       "id": "expo-2026-27-taemin-world-tour-liminal-in-singapore",
-      "title": "Events @ Singapore EXPO | 2026–27 TAEMIN WORLD TOUR LiMiNaL in SINGAPORE",
+      "title": "Events @ Singapore EXPO | 2026–27 TAEMIN WORLD TOUR〈LiMiNaL〉 in SINGAPORE",
       "titleSource": "og:title",
       "titleReviewRequired": false,
       "startDate": "2027-01-23",
