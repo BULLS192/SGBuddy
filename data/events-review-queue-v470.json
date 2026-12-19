@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-20",
   "candidates": [
     {
       "id": "313-celebrateyourbdaywithus",
@@ -57,18 +57,6 @@
       "reason": "Verify original official admission details, current dates and public eligibility"
     },
     {
-      "id": "suntec-json-hi-end-asia-2026-2026-12-17",
-      "title": "Hi-End Asia 2026",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-19",
-      "venue": "Suntec Singapore Convention & Exhibition Centre",
-      "sourceId": "suntec-convention",
-      "sourceUrl": "https://www.suntecsingapore.com/visit-events/hi-end-asia-2026",
-      "status": "needs-review",
-      "access": "unverified",
-      "reason": "Review official admission, dates and public accessibility before publishing"
-    },
-    {
       "id": "suntec-json-twilight-flea-feast-2026-2026-12-18",
       "title": "Twilight: Flea & Feast 2026",
       "startDate": "2026-12-18",
@@ -81,24 +69,6 @@
       "reason": "Review official admission, dates and public accessibility before publishing"
     },
     {
-      "id": "expo-wash-for-good-charity-car-wash-event",
-      "title": "Events @ Singapore EXPO | Wash For Good- Charity Car Wash Event",
-      "titleSource": "og:title",
-      "titleReviewRequired": false,
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "Foyer 2 Level 1 Booth 1 & 2, Foyer 2 Level 2",
-      "sourceId": "expo",
-      "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/wash-for-good-charity-car-wash-event/",
-      "admission": "check",
-      "admissionEvidence": null,
-      "access": "unverified",
-      "publicAccessEvidence": null,
-      "status": "needs-review",
-      "kind": "event",
-      "reason": "Verify original official admission details, current dates and public eligibility"
-    },
-    {
       "id": "suntec-json-public-garden-2026-2026-12-19",
       "title": "Public Garden 2026",
       "startDate": "2026-12-19",
@@ -106,18 +76,6 @@
       "venue": "Suntec Singapore Convention & Exhibition Centre",
       "sourceId": "suntec-convention",
       "sourceUrl": "https://www.suntecsingapore.com/visit-events/public-garden-2026",
-      "status": "needs-review",
-      "access": "unverified",
-      "reason": "Review official admission, dates and public accessibility before publishing"
-    },
-    {
-      "id": "suntec-json-reign-championship-2026-2026-12-19",
-      "title": "Reign Championship 2026",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "venue": "Suntec Singapore Convention & Exhibition Centre",
-      "sourceId": "suntec-convention",
-      "sourceUrl": "https://www.suntecsingapore.com/visit-events/reign-championship-2026",
       "status": "needs-review",
       "access": "unverified",
       "reason": "Review official admission, dates and public accessibility before publishing"
@@ -419,28 +377,15 @@
   ],
   "diagnostics": [
     {
-      "source": "expo-html",
-      "kind": "event",
-      "reviewOnly": true,
-      "links": 8,
+      "feed": "suntec-json",
       "state": "reachable",
-      "reviewCandidates": 7
+      "candidateCount": 19,
+      "format": "squarespace-json"
     },
     {
-      "source": "suntec-city-html",
-      "kind": "event",
-      "reviewOnly": true,
-      "links": 0,
-      "state": "reachable",
-      "reviewCandidates": 0
-    },
-    {
-      "source": "313-html",
-      "kind": "promotion",
-      "reviewOnly": true,
-      "links": 2,
-      "state": "reachable",
-      "reviewCandidates": 2
+      "feed": "nea-events-rss",
+      "state": "unavailable",
+      "message": "Not an RSS/Atom feed"
     }
   ]
 }
