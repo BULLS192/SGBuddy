@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "candidates": [
     {
       "id": "313-celebrateyourbdaywithus",
@@ -55,18 +55,6 @@
       "status": "needs-review",
       "kind": "event",
       "reason": "Verify original official admission details, current dates and public eligibility"
-    },
-    {
-      "id": "suntec-json-market-leaders-mini-mastermind-event-2026-12-22",
-      "title": "Market Leaders Mini-Mastermind Event",
-      "startDate": "2026-12-22",
-      "endDate": "2026-12-22",
-      "venue": "Suntec Singapore Convention & Exhibition Centre",
-      "sourceId": "suntec-convention",
-      "sourceUrl": "https://www.suntecsingapore.com/visit-events/market-leaders-mini-mastermind-event-1-9c79a",
-      "status": "needs-review",
-      "access": "unverified",
-      "reason": "Review official admission, dates and public accessibility before publishing"
     },
     {
       "id": "suntec-json-mercury-festival-singapore-2026-2026-12-25",
@@ -126,6 +114,24 @@
       "venue": "Hall 4B",
       "sourceId": "expo",
       "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/home-appliance-fair-jan-2027/",
+      "admission": "check",
+      "admissionEvidence": null,
+      "access": "unverified",
+      "publicAccessEvidence": null,
+      "status": "needs-review",
+      "kind": "event",
+      "reason": "Verify original official admission details, current dates and public eligibility"
+    },
+    {
+      "id": "expo-tlm-food-expo",
+      "title": "Events @ Singapore EXPO | TLM Food Expo",
+      "titleSource": "og:title",
+      "titleReviewRequired": false,
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-10",
+      "venue": "Hall 6A",
+      "sourceId": "expo",
+      "sourceUrl": "https://www.singaporeexpo.com.sg/events-at-expo/tlm-food-expo/",
       "admission": "check",
       "admissionEvidence": null,
       "access": "unverified",
@@ -374,9 +380,9 @@
       "source": "expo-html",
       "kind": "event",
       "reviewOnly": true,
-      "links": 7,
+      "links": 8,
       "state": "reachable",
-      "reviewCandidates": 7
+      "reviewCandidates": 8
     },
     {
       "source": "suntec-city-html",
